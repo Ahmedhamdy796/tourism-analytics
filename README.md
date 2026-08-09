@@ -3,6 +3,12 @@
 ### Architecture
 This project runs a streaming lakehouse architecture that combines Kafka event ingestion with Debezium CDC from PostgreSQL, processes data through Spark Structured Streaming, stores curated Delta Lake tables on MinIO, serves analytics through Trino and dbt models, visualizes outputs in Superset dashboards, and uses Airflow for recurring maintenance and orchestration tasks.
 
+### Workflow
+![Workflow](images/workflow.png)
+
+### Tools Used
+![Tools Used](images/tools-used.png)
+
 ### Services & Ports
 | Service | Host Port |
 |---|---|
