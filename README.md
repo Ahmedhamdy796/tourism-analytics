@@ -9,6 +9,9 @@ This project runs a streaming lakehouse architecture that combines Kafka event i
 ### Tools Used
 ![Tools Used](images/tools-used.png)
 
+### Power BI Dashboard
+![Power BI Dashboard](images/powerbi-dashboard.png)
+
 ### Services & Ports
 | Service | Host Port |
 |---|---|
